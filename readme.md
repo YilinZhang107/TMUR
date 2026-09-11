@@ -1,10 +1,10 @@
-# TMUR Release Code
+# 🧭 Are Independently Estimated View Uncertainties Comparable? Unified Routing for Trusted Multi-View Classification
 
-This folder contains the accepted paper's **Trusted Multi-view learning with Unified Routing (TMUR)** method.
+Official implementation of **TMUR**, accepted at **ACM Multimedia 2026 (MM '26)**.
 
-No comparison-method repository or baseline implementation is included.
+TMUR uses a unified router to combine evidence from view-private experts and a collaborative expert for trusted multi-view classification.
 
-## Files
+## 🗂️ Repository Structure
 
 ```text
 src/release/
@@ -16,7 +16,7 @@ src/release/
 └── requirements.txt
 ```
 
-## Environment
+## 🛠️ Installation
 
 Python 3.10 or newer is recommended. Install the dependencies with:
 
@@ -26,7 +26,7 @@ pip install -r src/release/requirements.txt
 
 The code automatically uses CUDA when it is available and otherwise runs on CPU.
 
-## Dataset location
+## 📦 Datasets
 
 By default, dataset files are read from `<project-root>/dataset`. You can keep the datasets elsewhere by setting `TMUR_DATA_ROOT` before running:
 
@@ -61,7 +61,7 @@ Expected file names are:
 | `BBC` | `BBC.mat` |
 | `Leaves100` | `100Leaves.mat` |
 
-## Run TMUR
+## 🚀 Quick Start
 
 Open `main.py` and change one line near the top:
 
@@ -89,7 +89,7 @@ To verify an installation without dataset files:
 python src/release/main.py --smoke-test --output-root .tmp/release_smoke/tmur
 ```
 
-## Citation
+## 📖 Citation
 
 If you find this work useful, please cite our paper:
 
